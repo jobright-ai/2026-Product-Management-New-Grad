@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Distributed Spectrum](https://distributedspectrum.com)** | **[Product Operations](https://jobright.ai/jobs/info/6aa5e83242411952ff9aa61c?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 02 |
+| **[Chamberlain Group](http://www.chamberlaingroup.com)** | **[Associate Product Manager (Hybrid - Oak Brook, IL)](https://jobright.ai/jobs/info/6ad7ebfae4b94611ab84a572?utm_campaign=Product%20Management&utm_source=1103)** | Oak Brook, IL, United States | Hybrid | Dec 02 |
 | **[Weidmüller Canada](https://www.weidmuller.ca)** | **[DFC Product Specialist](https://jobright.ai/jobs/info/6b1062b26aaa284d4e201ae4?utm_campaign=Product%20Management&utm_source=1103)** | Markham, ON, Canada | Hybrid | Dec 02 |
 | **[Crocs, Inc.](http://www.crocs.com)** | **[Product Line Coordinator](https://jobright.ai/jobs/info/6b105e2d311724ec505f8c3d?utm_campaign=Product%20Management&utm_source=1103)** | Westwood, MA, United States | On Site | Dec 02 |
 | **[Northwell Health](https://www.northwell.edu/)** | **[Associate Product Services & Management Analyst](https://jobright.ai/jobs/info/6b0f0a0a8da39f9dd1b954d8?utm_campaign=Product%20Management&utm_source=1103)** | Lake Success, NY, United States | On Site | Dec 02 |
@@ -98,15 +100,15 @@ For a complete list, click the following sortable link below:
 | **[name.com](http://www.name.com)** | **[Associate Product Manager](https://jobright.ai/jobs/info/6af0fc16676e3f91d3270f85?utm_campaign=Product%20Management&utm_source=1103)** | Denver, CO, United States | On Site | Nov 30 |
 | ↳ | **[Associate Product Manager](https://jobright.ai/jobs/info/6aeb6044a0b134121d999f1b?utm_campaign=Product%20Management&utm_source=1103)** | Denver, CO, United States | Hybrid | Nov 30 |
 | **[Kiss Beauty Group](https://www.kissusa.com)** | **[Assistant Product Manager, Fashion/Hair Accessory Category](https://jobright.ai/jobs/info/6a563fedf7517b519ad545dc?utm_campaign=Product%20Management&utm_source=1103)** | USA, NY, Port Washington, HQ, United States of America | On Site | Nov 30 |
-| **[EDS Strategy](https://edsstrategy.com)** | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5eb80527bf767ea68f868a?utm_campaign=Product%20Management&utm_source=1103)** | Edison, NJ, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a58521d68d16a30e24127d2?utm_campaign=Product%20Management&utm_source=1103)** | Orlando, FL, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e289ce51a1e18a240c631?utm_campaign=Product%20Management&utm_source=1103)** | Baltimore, MD, United States | On Site | Nov 29 |
+| **[EDS Strategy](https://edsstrategy.com)** | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e289ce51a1e18a240c631?utm_campaign=Product%20Management&utm_source=1103)** | Baltimore, MD, United States | On Site | Nov 29 |
 | ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a6b25d55c54bc4752ce758d?utm_campaign=Product%20Management&utm_source=1103)** | Jacksonville, FL, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7a0203bb6ca93ae56195f0?utm_campaign=Product%20Management&utm_source=1103)** | Tampa, FL, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e2197b56bea5779c03ed2?utm_campaign=Product%20Management&utm_source=1103)** | Houston, TX, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a74b8cd20b26a6e93f4871f?utm_campaign=Product%20Management&utm_source=1103)** | Dedham, MA, United States | On Site | Nov 29 |
 | ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5e9d05f29acc1a11748a2c?utm_campaign=Product%20Management&utm_source=1103)** | Oakland Park, FL, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e2197b56bea5779c03ed2?utm_campaign=Product%20Management&utm_source=1103)** | Houston, TX, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5eb80527bf767ea68f868a?utm_campaign=Product%20Management&utm_source=1103)** | Edison, NJ, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a74b8cd20b26a6e93f4871f?utm_campaign=Product%20Management&utm_source=1103)** | Dedham, MA, United States | On Site | Nov 29 |
 | ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e2198e2030208f2767d1e?utm_campaign=Product%20Management&utm_source=1103)** | Marlton, NJ, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a58521d68d16a30e24127d2?utm_campaign=Product%20Management&utm_source=1103)** | Orlando, FL, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7a0203bb6ca93ae56195f0?utm_campaign=Product%20Management&utm_source=1103)** | Tampa, FL, United States | On Site | Nov 29 |
 | **[Voya Financial](https://www.voya.com/)** | **[IM Entry Level Analyst Program - Product Management Analyst](https://jobright.ai/jobs/info/6b0dde7cf91499900ee5a461?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Nov 29 |
 | **[Lambda](https://lambda.ai)** | **[Internal Tools & Data Product Analyst](https://jobright.ai/jobs/info/6a63c8b8979290281c704193?utm_campaign=Product%20Management&utm_source=1103)** | San Francisco, CA, United States | Hybrid | Nov 29 |
 | **[Wingz](https://wingz.com)** | **[Technical Product Manager (Remote, US Only)](https://jobright.ai/jobs/info/6af7ee8342ae65e2c8f3a568?utm_campaign=Product%20Management&utm_source=1103)** | United States | Remote | Nov 28 |
@@ -141,5 +143,4 @@ For a complete list, click the following sortable link below:
 | **[Group 1 Automotive](http://www.group1auto.com/index.htm)** | **[Automotive Product Specialist](https://jobright.ai/jobs/info/6b0813ea58da992a6cc0b325?utm_campaign=Product%20Management&utm_source=1103)** | Egg Harbor, NJ, United States | On Site | Nov 26 |
 | ↳ | **[Automotive Product Specialist](https://jobright.ai/jobs/info/6b0813e0aa59d5ea1da5047b?utm_campaign=Product%20Management&utm_source=1103)** | Bowie, MD, United States | On Site | Nov 26 |
 | **[TMX Group](http://www.tmx.com)** | **[Product Analyst](https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87?utm_campaign=Product%20Management&utm_source=1103)** | Newport Beach, CA, United States | Hybrid | Nov 26 |
-| **[Australian Broadcasting Corporation (ABC)](http://www.abc.net.au)** | **[Product Services Analyst - Technology](https://jobright.ai/jobs/info/6b03d5105da88988c83fe0fa?utm_campaign=Product%20Management&utm_source=1103)** | Sydney, New South Wales, Australia | Hybrid | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
