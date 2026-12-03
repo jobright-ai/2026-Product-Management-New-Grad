@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Winspire](https://www.winspireme.com/)** | **[Product Development Specialist (Part-time)](https://jobright.ai/jobs/info/6b1181d71ea92104b5f81c38?utm_campaign=Product%20Management&utm_source=1103)** | United States | Remote | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[Global Content Ecosystem Policy Operation Graduate (TikTok-Product-Content Ecosystem) - 2027 Start](https://jobright.ai/jobs/info/6a755fefb17cba569035a0ce?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 03 |
 | **[Kraft Heinz](http://www.kraftheinzcompany.com)** | **[Assoc Sci, R&D - Product Dev](https://jobright.ai/jobs/info/6ad7e71d54bbabbab0703a81?utm_campaign=Product%20Management&utm_source=1103)** | Glenview, IL, United States | On Site | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e42b56bea5779c063a7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 03 |
@@ -66,8 +67,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Global Product Strategy & Operation Graduate (Scaled Growth ) - 2027 Start](https://jobright.ai/jobs/info/6a7f600aad9ff00c26badce0?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 03 |
 | **[lululemon](http://shop.lululemon.com)** | **[Product Operations Lead (Contract) / Houston CityCentre](https://jobright.ai/jobs/info/6ad8e8b2b0725dc268dd7052?utm_campaign=Product%20Management&utm_source=1103)** | Houston, TX, United States | On Site | Dec 03 |
 | ↳ | **[Product Operations Lead / Boston Prudential Center](https://jobright.ai/jobs/info/6abc205cd6acfd3dd29fc308?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | On Site | Dec 03 |
-| **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[Service Segment Mgr Level 1](https://jobright.ai/jobs/info/6af2847bd622b1b75451a1e7?utm_campaign=Product%20Management&utm_source=1103)** | Sunnyvale, CA, United States | On Site | Dec 02 |
-| ↳ | **[Service Segment Mgr Level 1](https://jobright.ai/jobs/info/6af28546d622b1b75451a250?utm_campaign=Product%20Management&utm_source=1103)** | Andover, MA, United States | On Site | Dec 02 |
+| **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[Service Segment Mgr Level 1](https://jobright.ai/jobs/info/6af28546d622b1b75451a250?utm_campaign=Product%20Management&utm_source=1103)** | Andover, MA, United States | On Site | Dec 02 |
+| ↳ | **[Service Segment Mgr Level 1](https://jobright.ai/jobs/info/6af2847bd622b1b75451a1e7?utm_campaign=Product%20Management&utm_source=1103)** | Sunnyvale, CA, United States | On Site | Dec 02 |
 | ↳ | **[Service Segment Mgr Level 1](https://jobright.ai/jobs/info/6af28203c1c5e295b30f7922?utm_campaign=Product%20Management&utm_source=1103)** | Sunnyvale, CA, United States | On Site | Dec 02 |
 | **[GeneDx](https://www.genedx.com)** | **[Contract Data Product Operations Analyst](https://jobright.ai/jobs/info/6b113c247b95ec2d6bf98044?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | Remote | Dec 02 |
 | **[Mastercard](http://www.mastercard.com)** | **[Specialist, Global Product Management](https://jobright.ai/jobs/info/6b117c123e3468f6f3db6f50?utm_campaign=Product%20Management&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 02 |
@@ -114,15 +115,15 @@ For a complete list, click the following sortable link below:
 | **[name.com](http://www.name.com)** | **[Associate Product Manager](https://jobright.ai/jobs/info/6af0fc16676e3f91d3270f85?utm_campaign=Product%20Management&utm_source=1103)** | Denver, CO, United States | On Site | Nov 30 |
 | ↳ | **[Associate Product Manager](https://jobright.ai/jobs/info/6aeb6044a0b134121d999f1b?utm_campaign=Product%20Management&utm_source=1103)** | Denver, CO, United States | Hybrid | Nov 30 |
 | **[Kiss Beauty Group](https://www.kissusa.com)** | **[Assistant Product Manager, Fashion/Hair Accessory Category](https://jobright.ai/jobs/info/6a563fedf7517b519ad545dc?utm_campaign=Product%20Management&utm_source=1103)** | USA, NY, Port Washington, HQ, United States of America | On Site | Nov 30 |
-| **[EDS Strategy](https://edsstrategy.com)** | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5eb80527bf767ea68f868a?utm_campaign=Product%20Management&utm_source=1103)** | Edison, NJ, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a74b8cd20b26a6e93f4871f?utm_campaign=Product%20Management&utm_source=1103)** | Dedham, MA, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5e9d05f29acc1a11748a2c?utm_campaign=Product%20Management&utm_source=1103)** | Oakland Park, FL, United States | On Site | Nov 29 |
+| **[EDS Strategy](https://edsstrategy.com)** | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e289ce51a1e18a240c631?utm_campaign=Product%20Management&utm_source=1103)** | Baltimore, MD, United States | On Site | Nov 29 |
 | ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7a0203bb6ca93ae56195f0?utm_campaign=Product%20Management&utm_source=1103)** | Tampa, FL, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e289ce51a1e18a240c631?utm_campaign=Product%20Management&utm_source=1103)** | Baltimore, MD, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e2198e2030208f2767d1e?utm_campaign=Product%20Management&utm_source=1103)** | Marlton, NJ, United States | On Site | Nov 29 |
 | ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a6b25d55c54bc4752ce758d?utm_campaign=Product%20Management&utm_source=1103)** | Jacksonville, FL, United States | On Site | Nov 29 |
-| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a58521d68d16a30e24127d2?utm_campaign=Product%20Management&utm_source=1103)** | Orlando, FL, United States | On Site | Nov 29 |
 | ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e2197b56bea5779c03ed2?utm_campaign=Product%20Management&utm_source=1103)** | Houston, TX, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a58521d68d16a30e24127d2?utm_campaign=Product%20Management&utm_source=1103)** | Orlando, FL, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5e9d05f29acc1a11748a2c?utm_campaign=Product%20Management&utm_source=1103)** | Oakland Park, FL, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a74b8cd20b26a6e93f4871f?utm_campaign=Product%20Management&utm_source=1103)** | Dedham, MA, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a7e2198e2030208f2767d1e?utm_campaign=Product%20Management&utm_source=1103)** | Marlton, NJ, United States | On Site | Nov 29 |
+| ↳ | **[Product Demonstrator](https://jobright.ai/jobs/info/6a5eb80527bf767ea68f868a?utm_campaign=Product%20Management&utm_source=1103)** | Edison, NJ, United States | On Site | Nov 29 |
 | **[Voya Financial](https://www.voya.com/)** | **[IM Entry Level Analyst Program - Product Management Analyst](https://jobright.ai/jobs/info/6b0dde7cf91499900ee5a461?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Nov 29 |
 | **[Lambda](https://lambda.ai)** | **[Internal Tools & Data Product Analyst](https://jobright.ai/jobs/info/6a63c8b8979290281c704193?utm_campaign=Product%20Management&utm_source=1103)** | San Francisco, CA, United States | Hybrid | Nov 29 |
 | **[Wingz](https://wingz.com)** | **[Technical Product Manager (Remote, US Only)](https://jobright.ai/jobs/info/6af7ee8342ae65e2c8f3a568?utm_campaign=Product%20Management&utm_source=1103)** | United States | Remote | Nov 28 |
