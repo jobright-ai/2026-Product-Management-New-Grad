@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[PUMA Group](http://us.puma.com/)** | **[Apprentice Product Line Management Sportstyle Footwear](https://jobright.ai/jobs/info/6b25d4fa6b78cb638370855e?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | On Site | Dec 19 |
 | **[Square Enix America](http://sqex.me/linkedin)** | **[Coordinator, GIP&MD (Local Merchandise)](https://jobright.ai/jobs/info/6b260fecb389ac6326ac4c42?utm_campaign=Product%20Management&utm_source=1103)** | El Segundo, CA, United States | On Site | Dec 18 |
 | **[Jerry](https://jerry.ai)** | **[Product Manager (2x YC founder mentorship)](https://jobright.ai/jobs/info/6b25d63fb389ac6326ac4026?utm_campaign=Product%20Management&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 18 |
 | ↳ | **[Product Manager-in-Training (YC cofounder/CEO-led)](https://jobright.ai/jobs/info/6b25d623095adb918528847e?utm_campaign=Product%20Management&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 18 |
@@ -78,7 +79,6 @@ For a complete list, click the following sortable link below:
 | **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[AIOps Product Manager Graduate](https://jobright.ai/jobs/info/6b23143d93b485be5434460b?utm_campaign=Product%20Management&utm_source=1103)** | Sunnyvale, CA, United States | On Site | Dec 17 |
 | **[The Cigna Group](https://www.cigna.com/)** | **[Managed Care Pharmacist Resident - Evernorth - Remote/Hybrid (Product Strategy & Development)](https://jobright.ai/jobs/info/6b1af26749662caa721aec61?utm_campaign=Product%20Management&utm_source=1103)** | United States | Remote | Dec 17 |
 | **[Roche](http://www.roche.com)** | **[Scientific Product Leader, Technical Innovation Domain](https://jobright.ai/jobs/info/6b25a17e8c05d77f41266a47?utm_campaign=Product%20Management&utm_source=1103)** | South San Francisco, CA, United States | Hybrid | Dec 17 |
-| **[PUMA Group](http://us.puma.com/)** | **[Apprentice Product Line Management Sportstyle Footwear](https://jobright.ai/jobs/info/6b25d4fa6b78cb638370855e?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | On Site | Dec 17 |
 | **[Medtronic](https://www.medtronic.com)** | **[Associate Product Manager – Carotid Portfolio (Onsite in Irvine, CA)](https://jobright.ai/jobs/info/6b25486a6b78cb6383703d95?utm_campaign=Product%20Management&utm_source=1103)** | Irvine, CA, United States | On Site | Dec 17 |
 | **[Genentech](http://gene.com)** | **[Scientific Product Leader, Technical Innovation Domain](https://jobright.ai/jobs/info/6b257e6814df4cb6e63c4e1d?utm_campaign=Product%20Management&utm_source=1103)** | South San Francisco, CA, United States | Hybrid | Dec 17 |
 | **[Bank of America](https://www.bankofamerica.com)** | **[Family Office Solutions Product Manager I](https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 17 |
