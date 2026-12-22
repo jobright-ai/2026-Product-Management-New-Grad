@@ -57,11 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[TheGuarantors](https://www.theguarantors.com)** | **[Product Manager](https://jobright.ai/jobs/info/6b2ac9f90f76006e96e0c969?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 22 |
+| **[DuPont™ Spectrum™](http://www.spectrumplastics.com)** | **[Jr Product Manager](https://jobright.ai/jobs/info/6b2ac62990afa188b0bce218?utm_campaign=Product%20Management&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 22 |
 | **[LG Electronics](http://www.lg.com)** | **[HVAC Product Planning Program Manager](https://jobright.ai/jobs/info/6af5fa95a4a5218a07e81e01?utm_campaign=Product%20Management&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 22 |
 | **[Amazon](https://amazon.com)** | **[Category Manager I, Worldwide Grocery Stores (WWGS) Private Brands](https://jobright.ai/jobs/info/6afc608c40b855eb290ca5b6?utm_campaign=Product%20Management&utm_source=1103)** | Austin, TX, United States | On Site | Dec 22 |
 | **[Databricks](https://www.databricks.com)** | **[Product Design New Grad (2027 Start)](https://jobright.ai/jobs/info/6ac975c3d4a5a037074126e9?utm_campaign=Product%20Management&utm_source=1103)** | San Francisco, CA, United States | On Site | Dec 22 |
 | **[Kraft Heinz](http://www.kraftheinzcompany.com)** | **[Assoc Sci, R&D - Product Dev](https://jobright.ai/jobs/info/6ad7e71d54bbabbab0703a81?utm_campaign=Product%20Management&utm_source=1103)** | Glenview, IL, United States | On Site | Dec 22 |
 | **[Hearst Television](http://www.hearsttelevision.com)** | **[Associate Product Manager - Digital Mobile & Streaming](https://jobright.ai/jobs/info/6b29fa26095adb9185295562?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 21 |
+| **[Motorola Solutions](http://www.motorolasolutions.com)** | **[Product Owner - Remote](https://jobright.ai/jobs/info/6b2ad2702c400b47be4a32e2?utm_campaign=Product%20Management&utm_source=1103)** | Illinois, United States | Remote | Dec 21 |
+| **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 21 |
 | **[Square Enix America](http://sqex.me/linkedin)** | **[Coordinator, GIP&MD (Local Merchandise)](https://jobright.ai/jobs/info/6b28898f095adb918528dec0?utm_campaign=Product%20Management&utm_source=1103)** | El Segundo, CA, United States | Hybrid | Dec 21 |
 | **[Spencer's](http://www.spencersonline.com/)** | **[Assistant Product Manager](https://jobright.ai/jobs/info/6b227583714c4b0694cebf29?utm_campaign=Product%20Management&utm_source=1103)** | Egg Harbor Township, NJ, United States | On Site | Dec 21 |
 | ↳ | **[Assistant Product Manager](https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd?utm_campaign=Product%20Management&utm_source=1103)** | Egg Harbor Township, NJ, United States | On Site | Dec 21 |
