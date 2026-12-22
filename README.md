@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[LG Electronics](http://www.lg.com)** | **[HVAC Product Planning Program Manager](https://jobright.ai/jobs/info/6af5fa95a4a5218a07e81e01?utm_campaign=Product%20Management&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 22 |
 | **[Amazon](https://amazon.com)** | **[Category Manager I, Worldwide Grocery Stores (WWGS) Private Brands](https://jobright.ai/jobs/info/6afc608c40b855eb290ca5b6?utm_campaign=Product%20Management&utm_source=1103)** | Austin, TX, United States | On Site | Dec 22 |
 | **[Databricks](https://www.databricks.com)** | **[Product Design New Grad (2027 Start)](https://jobright.ai/jobs/info/6ac975c3d4a5a037074126e9?utm_campaign=Product%20Management&utm_source=1103)** | San Francisco, CA, United States | On Site | Dec 22 |
 | **[Kraft Heinz](http://www.kraftheinzcompany.com)** | **[Assoc Sci, R&D - Product Dev](https://jobright.ai/jobs/info/6ad7e71d54bbabbab0703a81?utm_campaign=Product%20Management&utm_source=1103)** | Glenview, IL, United States | On Site | Dec 22 |
