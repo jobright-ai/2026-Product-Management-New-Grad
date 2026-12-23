@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[EliseAI](http://www.eliseai.com)** | **[Product Operations Associate, Finance Transformation - Future Platforms / Housing](https://jobright.ai/jobs/info/6af35b7780020ca3a8974ccb?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 | **[B. Braun Medical Inc. (US)](http://www.bbraunusa.com)** | **[Associate Product Manager I](https://jobright.ai/jobs/info/6b2b3a4a0ca95bbbff880270?utm_campaign=Product%20Management&utm_source=1103)** | Bethlehem, PA, United States | On Site | Dec 22 |
 | **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 22 |
 | **[Motorola Solutions](http://www.motorolasolutions.com)** | **[Product Owner - Remote](https://jobright.ai/jobs/info/6b2ad2702c400b47be4a32e2?utm_campaign=Product%20Management&utm_source=1103)** | Illinois, United States | Remote | Dec 22 |
@@ -137,6 +138,4 @@ For a complete list, click the following sortable link below:
 | **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[AIOps Product Manager Graduate](https://jobright.ai/jobs/info/6b231041665b591caac3f9a4?utm_campaign=Product%20Management&utm_source=1103)** | Sunnyvale, CA, United States | On Site | Dec 16 |
 | **[Mutual of Omaha](http://www.mutualofomaha.com)** | **[Business Systems Analyst -Digital Marketing](https://jobright.ai/jobs/info/6b2416a3e1324869ae9fd007?utm_campaign=Product%20Management&utm_source=1103)** | Omaha, NE, United States | Hybrid | Dec 16 |
 | **[Dollar Tree Stores](http://dollartree.com)** | **[Assortment Planner](https://jobright.ai/jobs/info/6b242498d32cd76f641e644a?utm_campaign=Product%20Management&utm_source=1103)** | Chesapeake, VA, United States | On Site | Dec 16 |
-| **[Amphenol](http://www.amphenol-tcs.com/)** | **[Product Specialist](https://jobright.ai/jobs/info/6b230e6d93b485be54344194?utm_campaign=Product%20Management&utm_source=1103)** | Yocumtown, PA, United States | On Site | Dec 16 |
-| ↳ | **[Product Specialist](https://jobright.ai/jobs/info/6b230e02665b591caac3f83c?utm_campaign=Product%20Management&utm_source=1103)** | Yocumtown, PA, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
