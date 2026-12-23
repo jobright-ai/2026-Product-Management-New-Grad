@@ -140,5 +140,4 @@ For a complete list, click the following sortable link below:
 | **[Amphenol](http://www.amphenol-tcs.com/)** | **[Product Specialist](https://jobright.ai/jobs/info/6b230e6d93b485be54344194?utm_campaign=Product%20Management&utm_source=1103)** | Yocumtown, PA, United States | On Site | Dec 16 |
 | ↳ | **[Product Specialist](https://jobright.ai/jobs/info/6b230e02665b591caac3f83c?utm_campaign=Product%20Management&utm_source=1103)** | Yocumtown, PA, United States | On Site | Dec 16 |
 | **[BugMD](https://bugmd.com/)** | **[Product Development Coordinator](https://jobright.ai/jobs/info/6b21a4427f1a1669054d1b62?utm_campaign=Product%20Management&utm_source=1103)** | Santa Ana, CA, United States | On Site | Dec 16 |
-| **[Caterpillar Inc.](https://www.caterpillar.com)** | **[Product Management - 12 Month Placement Scheme](https://jobright.ai/jobs/info/6b22d44b714c4b0694ceeacc?utm_campaign=Product%20Management&utm_source=1103)** | Peterborough, England, United Kingdom | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
