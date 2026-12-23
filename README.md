@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Clever Devices](https://www.cleverdevices.com/)** | **[Associate (Product Management)](https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9?utm_campaign=Product%20Management&utm_source=1103)** | Woodbury, NY, United States | On Site | Dec 23 |
+| **[Cisco](http://www.cisco.com)** | **[Engineering Product Management Specialist](https://jobright.ai/jobs/info/6b0f16789494bbeafd9b0603?utm_campaign=Product%20Management&utm_source=1103)** | Galway, Ireland | On Site | Dec 23 |
+| **[Flora Food Group](https://www.florafoodgroup.com)** | **[Analyst- Brand/Product Analytics](https://jobright.ai/jobs/info/6b0f1137ee8438c63c018225?utm_campaign=Product%20Management&utm_source=1103)** | Hackensack, NJ, United States | On Site | Dec 23 |
 | **[EliseAI](http://www.eliseai.com)** | **[Product Operations Associate, Finance Transformation - Future Platforms / Housing](https://jobright.ai/jobs/info/6af35b7780020ca3a8974ccb?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 | **[B. Braun Medical Inc. (US)](http://www.bbraunusa.com)** | **[Associate Product Manager I](https://jobright.ai/jobs/info/6b2b3a4a0ca95bbbff880270?utm_campaign=Product%20Management&utm_source=1103)** | Bethlehem, PA, United States | On Site | Dec 22 |
 | **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 22 |
@@ -134,8 +137,4 @@ For a complete list, click the following sortable link below:
 | **[Robinhood](https://www.robinhood.com)** | **[Associate Product Manager](https://jobright.ai/jobs/info/6b22fdeed650a1260a429a8d?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Point72](https://www.point72.com)** | **[Product Strategy Associate, Fundamental Equities](https://jobright.ai/jobs/info/6b230c2293b485be54343fe4?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 16 |
 | **[EliseAI](http://www.eliseai.com)** | **[Product Solutions Analyst / Housing](https://jobright.ai/jobs/info/6b22f9cd665b591caac3ee5f?utm_campaign=Product%20Management&utm_source=1103)** | Toronto, ON, Canada | On Site | Dec 16 |
-| **[Tyler Technologies](https://www.tylertech.com)** | **[Product Analyst](https://jobright.ai/jobs/info/6b230bf493b485be54343fbc?utm_campaign=Product%20Management&utm_source=1103)** | Falmouth, ME, United States | On Site | Dec 16 |
-| **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[AIOps Product Manager Graduate](https://jobright.ai/jobs/info/6b231041665b591caac3f9a4?utm_campaign=Product%20Management&utm_source=1103)** | Sunnyvale, CA, United States | On Site | Dec 16 |
-| **[Mutual of Omaha](http://www.mutualofomaha.com)** | **[Business Systems Analyst -Digital Marketing](https://jobright.ai/jobs/info/6b2416a3e1324869ae9fd007?utm_campaign=Product%20Management&utm_source=1103)** | Omaha, NE, United States | Hybrid | Dec 16 |
-| **[Dollar Tree Stores](http://dollartree.com)** | **[Assortment Planner](https://jobright.ai/jobs/info/6b242498d32cd76f641e644a?utm_campaign=Product%20Management&utm_source=1103)** | Chesapeake, VA, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
