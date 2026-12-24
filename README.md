@@ -57,8 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
-| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| **[Bevi](http://bevi.co)** | **[Associate Product Manager - Hardware](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | Hybrid | Dec 24 |
+| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
 | **[Macy's](http://www.macysjobs.com)** | **[Product Development Assistant](https://jobright.ai/jobs/info/6b2bf5b1c59bb841665fa3cd?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 | **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | **[NBCUniversal](https://www.nbcuniversal.com)** | **[Product Specialist](https://jobright.ai/jobs/info/6b2c5c52a09435ffa577252d?utm_campaign=Product%20Management&utm_source=1103)** | Universal City, CA, United States | Hybrid | Dec 23 |
@@ -70,8 +71,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Product Strategist Graduate (TikTok - Product - Business Analytics) - 2027 Start](https://jobright.ai/jobs/info/6ae2781e829a3bada160552b?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e42b56bea5779c063a7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e51b56bea5779c063ac?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
-| ↳ | **[GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Product Manager Graduate (Signal and Identity Product) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
+| ↳ | **[GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6a9d5d7568f82b40367379af?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Creative Product Manager Graduate (Creative and Brand Innovation) - 2027 Start](https://jobright.ai/jobs/info/6a7d10c9d77e8156a8e35ba8?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Global Product Strategy & Operation Graduate (Scaled Growth ) - 2027 Start](https://jobright.ai/jobs/info/6a7f600aad9ff00c26badce0?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
