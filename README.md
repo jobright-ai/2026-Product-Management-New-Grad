@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[CAA Club Group](http://www.caasco.com)** | **[Product Coordinator - Travel](https://jobright.ai/jobs/info/6af8219ecb5a5d4a77fca02e?utm_campaign=Product%20Management&utm_source=1103)** | Ontario, Canada | On Site | Dec 29 |
 | **[Kiss Beauty Group](https://www.kissusa.com)** | **[Associate, Product Development](https://jobright.ai/jobs/info/6adf98219a8c91d5c3587037?utm_campaign=Product%20Management&utm_source=1103)** | Port Washington, NY, United States | On Site | Dec 29 |
 | ↳ | **[Product Associate Product Development/Management](https://jobright.ai/jobs/info/6adf982b9a8c91d5c358703d?utm_campaign=Product%20Management&utm_source=1103)** | Port Washington, NY, United States | On Site | Dec 29 |
 | **[Omnea](https://www.omnea.co)** | **[Product Engineer](https://jobright.ai/jobs/info/6a3c00c0d261407de97fbda2?utm_campaign=Product%20Management&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 29 |
@@ -96,8 +97,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Product Line Coordinator Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b1cd51c8765b02ed79b8932?utm_campaign=Product%20Management&utm_source=1103)** | Westwood, MA, United States | Hybrid | Dec 24 |
 | **[DuPont™ Spectrum™](http://www.spectrumplastics.com)** | **[Jr Product Manager](https://jobright.ai/jobs/info/6b2ac62990afa188b0bce218?utm_campaign=Product%20Management&utm_source=1103)** | Alpharetta, GA, United States | On Site | Dec 24 |
 | **[Bevi](http://bevi.co)** | **[Associate Product Manager - Hardware](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | Hybrid | Dec 24 |
-| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
-| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
 | **[Macy's](http://www.macysjobs.com)** | **[Product Development Assistant](https://jobright.ai/jobs/info/6b2bf5b1c59bb841665fa3cd?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 | **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | **[NBCUniversal](https://www.nbcuniversal.com)** | **[Product Specialist](https://jobright.ai/jobs/info/6b2c5c52a09435ffa577252d?utm_campaign=Product%20Management&utm_source=1103)** | Universal City, CA, United States | Hybrid | Dec 23 |
@@ -125,5 +126,4 @@ For a complete list, click the following sortable link below:
 | **[Continuum AI](https://gocontinuum.ai)** | **[Associate Product Manager Platform](https://jobright.ai/jobs/info/6b2af9170ca95bbbff87f02b?utm_campaign=Product%20Management&utm_source=1103)** | Chicago, IL, United States | Hybrid | Dec 22 |
 | **[Blackstone](http://blackstone.com)** | **[Blackstone Infrastructure Partners - Institutional Client Solutions (ICS) - Product Specialist - Analyst](https://jobright.ai/jobs/info/6b2afa800f76006e96e0e4fb?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 22 |
 | **[Evio](https://www.evio.com)** | **[Product Operations Analyst - Digital Health](https://jobright.ai/jobs/info/6b1305047a4d7d5d6e91b9ed?utm_campaign=Product%20Management&utm_source=1103)** | United States | Remote | Dec 22 |
-| **[Tolko Industries](https://tolko.com/)** | **[Product Coordinator - EWP (12-Month Term)](https://jobright.ai/jobs/info/6b2ae9320ca95bbbff87e7dd?utm_campaign=Product%20Management&utm_source=1103)** | Vernon, British Columbia, Canada | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
