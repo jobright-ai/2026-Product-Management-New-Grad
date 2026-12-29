@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sentry](https://www.sentry.com/)** | **[IT Product Analyst (Hybrid Work Model)](https://jobright.ai/jobs/info/6b32edcf241a73c892d4de92?utm_campaign=Product%20Management&utm_source=1103)** | Freeport, IL 61032, United States | Hybrid | Dec 28 |
+| **[MarginEdge](https://www.marginedge.com)** | **[Product Owner - Payments](https://jobright.ai/jobs/info/6b11ad0fffcc4a68edc5134d?utm_campaign=Product%20Management&utm_source=1103)** | Arlington, VA, United States | Remote | Dec 28 |
 | **[Tyler Technologies](https://www.tylertech.com)** | **[Product Analyst - Tax](https://jobright.ai/jobs/info/6ae36f92d45dc30fb7d295ff?utm_campaign=Product%20Management&utm_source=1103)** | Yarmouth, ME, United States | On Site | Dec 28 |
 | **[NIKSUN](http://www.niksun.com)** | **[Junior Engineer, Product Mangement](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103)** | Princeton, NJ, United States | On Site | Dec 28 |
 | **[Lynco Products](http://www.lyncoproducts.net)** | **[Associate Category Manager - Consumer Products & Merchandising](https://jobright.ai/jobs/info/6b3294d9253dbcd7bb02a5a4?utm_campaign=Product%20Management&utm_source=1103)** | Rock Island, IL, United States | On Site | Dec 28 |
@@ -99,8 +101,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Logistics Product Strategy & Operations Graduate - 2027 Start (MBA)](https://jobright.ai/jobs/info/6b0e4d5dbfbd3c7230fb19db?utm_campaign=Product%20Management&utm_source=1103)** | Seattle, WA, United States | On Site | Dec 23 |
 | ↳ | **[Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e42b56bea5779c063a7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Product Strategist Graduate (TikTok - Product - Business Analytics) - 2027 Start](https://jobright.ai/jobs/info/6ae2781e829a3bada160552b?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
-| ↳ | **[GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Product Manager Graduate (Signal and Identity Product) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
+| ↳ | **[GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://jobright.ai/jobs/info/6a7e7e51b56bea5779c063ac?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Creative Product Manager Graduate (Creative and Brand Innovation) - 2027 Start](https://jobright.ai/jobs/info/6a7d10c9d77e8156a8e35ba8?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6a9d5d7568f82b40367379af?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
