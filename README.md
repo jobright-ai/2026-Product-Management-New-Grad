@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[S&P Global](https://www.spglobal.com)** | **[Product Associate, Channels CX](https://jobright.ai/jobs/info/6b189bb12577beec1bc188c3?utm_campaign=Product%20Management&utm_source=1103)** | Englewood, CO, United States | On Site | Dec 30 |
 | **[Dollar Tree Stores](http://dollartree.com)** | **[Assortment Planner](https://jobright.ai/jobs/info/6b242498d32cd76f641e644a?utm_campaign=Product%20Management&utm_source=1103)** | Chesapeake, VA, United States | On Site | Dec 30 |
 | **[TMX Group](http://www.tmx.com)** | **[Product Analyst](https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87?utm_campaign=Product%20Management&utm_source=1103)** | Newport Beach, CA, United States | Hybrid | Dec 30 |
 | **[Fanatics](http://www.fanaticsinc.com)** | **[Associate Product Manager - Trading Cards](https://jobright.ai/jobs/info/6b103ce49889c8801051751e?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 30 |
