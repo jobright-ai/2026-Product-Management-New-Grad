@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Dollar Tree Stores](http://dollartree.com)** | **[Assortment Planner](https://jobright.ai/jobs/info/6b242498d32cd76f641e644a?utm_campaign=Product%20Management&utm_source=1103)** | Chesapeake, VA, United States | On Site | Dec 30 |
+| **[Fanatics](http://www.fanaticsinc.com)** | **[Associate Product Manager - Trading Cards](https://jobright.ai/jobs/info/6b103ce49889c8801051751e?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 30 |
 | **[ITS](https://www.its.co.uk)** | **[Junior Category Manager](https://jobright.ai/jobs/info/6b34bc4e266ae79a6dd845ee?utm_campaign=Product%20Management&utm_source=1103)** | Harlow, England, United Kingdom | On Site | Dec 30 |
 | **[Milliman](http://www.milliman.com)** | **[Product Analyst - Milwaukee Mortgage Solutions (Hybrid)](https://jobright.ai/jobs/info/6b3427facf95b79b8de65731?utm_campaign=Product%20Management&utm_source=1103)** | Brookfield, WI, United States | Hybrid | Dec 29 |
 | **[NIKSUN](http://www.niksun.com)** | **[Junior Engineer, Product Mangement](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103)** | Princeton, NJ, United States | On Site | Dec 29 |
@@ -103,10 +105,9 @@ For a complete list, click the following sortable link below:
 | **[Crocs, Inc.](http://www.crocs.com)** | **[Product Line Coordinator](https://jobright.ai/jobs/info/6b105e2d311724ec505f8c3d?utm_campaign=Product%20Management&utm_source=1103)** | Westwood, MA, United States | On Site | Dec 24 |
 | ↳ | **[Product Line Coordinator Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b1cd51c8765b02ed79b8932?utm_campaign=Product%20Management&utm_source=1103)** | Westwood, MA, United States | Hybrid | Dec 24 |
 | **[Bevi](http://bevi.co)** | **[Associate Product Manager - Hardware](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | Hybrid | Dec 24 |
-| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
-| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
 | **[Macy's](http://www.macysjobs.com)** | **[Product Development Assistant](https://jobright.ai/jobs/info/6b2bf5b1c59bb841665fa3cd?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 | **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | **[NBCUniversal](https://www.nbcuniversal.com)** | **[Product Specialist](https://jobright.ai/jobs/info/6b2c5c52a09435ffa577252d?utm_campaign=Product%20Management&utm_source=1103)** | Universal City, CA, United States | Hybrid | Dec 23 |
-| **[Jefferies](http://www.jefferies.com)** | **[2027 Technology Analyst - IB Tech Product Manager](https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
