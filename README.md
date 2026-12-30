@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Dollar Tree Stores](http://dollartree.com)** | **[Assortment Planner](https://jobright.ai/jobs/info/6b242498d32cd76f641e644a?utm_campaign=Product%20Management&utm_source=1103)** | Chesapeake, VA, United States | On Site | Dec 30 |
+| **[TMX Group](http://www.tmx.com)** | **[Product Analyst](https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87?utm_campaign=Product%20Management&utm_source=1103)** | Newport Beach, CA, United States | Hybrid | Dec 30 |
 | **[Fanatics](http://www.fanaticsinc.com)** | **[Associate Product Manager - Trading Cards](https://jobright.ai/jobs/info/6b103ce49889c8801051751e?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 30 |
 | **[ITS](https://www.its.co.uk)** | **[Junior Category Manager](https://jobright.ai/jobs/info/6b34bc4e266ae79a6dd845ee?utm_campaign=Product%20Management&utm_source=1103)** | Harlow, England, United Kingdom | On Site | Dec 30 |
 | **[Milliman](http://www.milliman.com)** | **[Product Analyst - Milwaukee Mortgage Solutions (Hybrid)](https://jobright.ai/jobs/info/6b3427facf95b79b8de65731?utm_campaign=Product%20Management&utm_source=1103)** | Brookfield, WI, United States | Hybrid | Dec 29 |
