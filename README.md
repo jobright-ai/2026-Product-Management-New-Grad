@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Next](https://www.next.co.uk/)** | **[Product Operations Assistant](https://jobright.ai/jobs/info/6b351814dc2f7ffbf87d384b?utm_campaign=Product%20Management&utm_source=1103)** | Leicester, Leicestershire, United Kingdom | On Site | Dec 30 |
+| **[Shorr Packaging Corp.](http://www.shorr.com/)** | **[National Accounts Corrugated Product Manager I](https://jobright.ai/jobs/info/6adfcf735dc7953215a4324d?utm_campaign=Product%20Management&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[Best Buy](https://www.bestbuy.com/)** | **[SWAT Product Flow Specialist](https://jobright.ai/jobs/info/6b2a572782ee6486b0b5090a?utm_campaign=Product%20Management&utm_source=1103)** | St. Peters, MO, United States | On Site | Dec 30 |
-| ↳ | **[SWAT Product Flow Specialist](https://jobright.ai/jobs/info/6b2a5804fa9450e2fd0794c9?utm_campaign=Product%20Management&utm_source=1103)** | Dearborn, MI, United States | On Site | Dec 30 |
 | ↳ | **[SWAT Product Flow Specialist](https://jobright.ai/jobs/info/6b2a56d690afa188b0bcb98f?utm_campaign=Product%20Management&utm_source=1103)** | Tinley Park, IL, United States | On Site | Dec 30 |
 | ↳ | **[SWAT Product Flow Specialist](https://jobright.ai/jobs/info/6b2a55bd0f76006e96e09f81?utm_campaign=Product%20Management&utm_source=1103)** | Brentwood, TN, United States | On Site | Dec 30 |
+| ↳ | **[SWAT Product Flow Specialist](https://jobright.ai/jobs/info/6b2a5804fa9450e2fd0794c9?utm_campaign=Product%20Management&utm_source=1103)** | Dearborn, MI, United States | On Site | Dec 30 |
 | **[Blue Square](https://bluesquare.uk.com/)** | **[Product Specialist](https://jobright.ai/jobs/info/6b35076ddc2f7ffbf87d3561?utm_campaign=Product%20Management&utm_source=1103)** | Doncaster, England, United Kingdom | On Site | Dec 30 |
 | **[impact.com](https://with-impact.com)** | **[Associate Product Manager (Contracting/Action Processing)](https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f?utm_campaign=Product%20Management&utm_source=1103)** | Seattle, WA, United States | Hybrid | Dec 30 |
 | **[S&P Global](https://www.spglobal.com)** | **[Product Associate, Channels CX](https://jobright.ai/jobs/info/6b189bb12577beec1bc188c3?utm_campaign=Product%20Management&utm_source=1103)** | Englewood, CO, United States | On Site | Dec 30 |
@@ -113,9 +115,7 @@ For a complete list, click the following sortable link below:
 | **[Crocs, Inc.](http://www.crocs.com)** | **[Product Line Coordinator](https://jobright.ai/jobs/info/6b105e2d311724ec505f8c3d?utm_campaign=Product%20Management&utm_source=1103)** | Westwood, MA, United States | On Site | Dec 24 |
 | ↳ | **[Product Line Coordinator Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b1cd51c8765b02ed79b8932?utm_campaign=Product%20Management&utm_source=1103)** | Westwood, MA, United States | Hybrid | Dec 24 |
 | **[Bevi](http://bevi.co)** | **[Associate Product Manager - Hardware](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103)** | Boston, MA, United States | Hybrid | Dec 24 |
-| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
-| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| **[Monster Energy](http://www.monsterenergy.com/)** | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
+| ↳ | **[New Product Development Specialist](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103)** | Corona, CA, United States | On Site | Dec 23 |
 | **[Macy's](http://www.macysjobs.com)** | **[Product Development Assistant](https://jobright.ai/jobs/info/6b2bf5b1c59bb841665fa3cd?utm_campaign=Product%20Management&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
-| **[Analog Devices](http://www.analog.com)** | **[Product Applications](https://jobright.ai/jobs/info/6b2acc9f2c400b47be4a30e6?utm_campaign=Product%20Management&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
-| **[NBCUniversal](https://www.nbcuniversal.com)** | **[Product Specialist](https://jobright.ai/jobs/info/6b2c5c52a09435ffa577252d?utm_campaign=Product%20Management&utm_source=1103)** | Universal City, CA, United States | Hybrid | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
