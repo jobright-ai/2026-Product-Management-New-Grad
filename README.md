@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Blue Square](https://bluesquare.uk.com/)** | **[Product Specialist](https://jobright.ai/jobs/info/6b35076ddc2f7ffbf87d3561?utm_campaign=Product%20Management&utm_source=1103)** | Doncaster, England, United Kingdom | On Site | Dec 30 |
+| **[impact.com](https://with-impact.com)** | **[Associate Product Manager (Contracting/Action Processing)](https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f?utm_campaign=Product%20Management&utm_source=1103)** | Seattle, WA, United States | Hybrid | Dec 30 |
 | **[S&P Global](https://www.spglobal.com)** | **[Product Associate, Channels CX](https://jobright.ai/jobs/info/6b189bb12577beec1bc188c3?utm_campaign=Product%20Management&utm_source=1103)** | Englewood, CO, United States | On Site | Dec 30 |
 | **[Dollar Tree Stores](http://dollartree.com)** | **[Assortment Planner](https://jobright.ai/jobs/info/6b242498d32cd76f641e644a?utm_campaign=Product%20Management&utm_source=1103)** | Chesapeake, VA, United States | On Site | Dec 30 |
 | **[TMX Group](http://www.tmx.com)** | **[Product Analyst](https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87?utm_campaign=Product%20Management&utm_source=1103)** | Newport Beach, CA, United States | Hybrid | Dec 30 |
